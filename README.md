@@ -50,3 +50,7 @@ https://github.com/qianzhuowo/ST-Chat-Jumper
 - [寒蝉正楷体](https://fonts.zeoseven.com/items/5/)
 - [霞鹜文楷](https://fonts.zeoseven.com/items/292/)
 ## 1.6.0 · 新增票根、铅印、诗笺和山海，共十款书摘。铅印默认在线加载京华老宋体，离线时回退至设备衬线字体。
+
+## 1.7.0 · 单条悬浮栏，大纲每页 50 楼。在外观与布局中打开「按钮与顺序」，轻点添加或移除。
+
+## 1.7.1 · 点铅笔编辑，再点同一按钮保存正在编辑的楼层。
